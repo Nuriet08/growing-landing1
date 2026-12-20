@@ -7,7 +7,7 @@ const developer = {
     isAvailable: true,
     skills: ["HTML", "CSS", "JavaScript", "Git", "Figma"], 
     contacts: {
-        email: "adolf@example.com",
+        email: "namanbekov68@gmail.com",
         phone: "+996999999999",
         city: "Бишкек",}
     
@@ -26,7 +26,7 @@ console.log("Email: " + developer.contacts.email);
 console.log("Телефон: " + developer.contacts.phone);
 console.log("Город: " + developer.contacts.city);
 
-console.log(developer["name"]);              // "Ахилес"
+console.log(developer["name"]);              // "Nuriet"
 console.log(developer["contacts"]["city"]);  // "Бишкек"
 
 
@@ -41,7 +41,7 @@ console.log("Проектов: " + developer.projectCount);
 console.log("Месяцев обучения: " + developer.monthsLearning);
 
 developer.status = "Учусь и работаю";                
-developer.contacts["telegram"] = "@GenroAs";    
+developer.contacts["telegram"] = "@Nuri";    
 
 console.log(developer.status);
 console.log(developer.contacts.telegram);
