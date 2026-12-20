@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Обо мне — Growing Landing">
+    <title>Обо мне — Growing Landing</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/about.css">
+    <script src="js/about.js" defer></script>
+</head>
+<body>
+<header class="header" id="top">
+    <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark">G</span> grow<span class="brand-dot">.</span>dev</a>
+        <input class="nav-toggle" type="checkbox" id="nav-toggle">
+        <label class="burger" for="nav-toggle"
+               aria-label="Открыть или закрыть меню"><span></span><span></span><span></span></label>
+        <nav class="nav" aria-label="Основная навигация">
+            <a href="index.html">Главная</a><a href="index.html#projects">Проекты</a><a href="about.html" aria-current="page" class="nav-current">Обо мне</a><a href="index.html#contact">Контакты</a>
+        </nav>
+        <a class="header-cta" href="index.html#contact">Связаться <span>↗</span></a>
+    </div>
+</header>
+
+<main class="container about-page">
+    <div class="about-form">
+
+        <div class="about-intro">
+            <div>
+                <p class="crumbs"><a href="index.html">Главная</a> / Обо мне</p>
+                <h1>Обо <em>мне</em></h1>
+                <p class="about-lead">Привет! Я начинающий веб-разработчик. Здесь вы можете узнать больше обо мне, моих проектах и навыках.</p>
+            </div>
+        </div>
+
+        <div class="about-layout">
+
+            <aside class="panel profile-card">
+                <img class="profile-photo" src="C:\Users\user\Pictures\Фоновые изображения рабочего стола\3. Леопард.jpg" alt="Фото разработчика">
+                <h2 id="profile-name">…</h2>
+                <p class="profile-role" id="profile-profession">…</p>
+                <p class="profile-text">Создаю современные веб-проекты и учусь новому каждый день.</p>
+            </aside>
+
+            <section class="panel panel-level" aria-labelledby="t1-title">
+                <h2 id="t1-title"><span class="panel-icon">📊</span> Статус разработчика</h2>
+                <label class="field"><span>Количество проектов:</span>
+                    <input type="number" name="projectsCount" id="projectsCount" required></label>
+                <label class="field"><span>Опыт (месяцев):</span>
+                    <input type="number" name="experience" id="experience" required></label>
+                <label class="field"><span>Ваш возраст:</span>
+                    <input type="number" name="age" id="age" required></label>
+
+                <div class="result-box">
+                    <p class="result-label">Ваш уровень:</p>
+                    <p class="result-big" id="level-result">…</p>
+                    <p class="result-small" id="level-age-status">…</p>
+                    <p class="junior-badge"><span id="junior-icon">…</span>
+                        <span><strong id="junior-result">…</strong></span></p>
+                </div>
+            </section>
+
+            <section class="panel panel-access" aria-labelledby="t2-title">
+                <h2 id="t2-title"><span class="panel-icon">👤</span> Доступ и стоимость</h2>
+                <label class="field"><span>Ваш статус:</span>
+                    <select  name="userRole" id="userRole">
+                        <option value="student" selected>Студент</option>
+                        <option value="teacher">Преподаватель</option>
+                        <option value="guest">Гость</option>
+                    </select></label>
+                <label class="field"><span>Вы зарегистрированы:</span>
+                    <select  name="isRegistered" id="isRegistered">
+                        <option value="yes" selected>Да</option>
+                        <option value="no">Нет</option>
+                    </select></label>
+                <label class="field"><span>Ваш возраст:</span>
+                    <input type="number" name="accessAge" id="accessAge" required></label>
+                <label class="field"><span>Базовая стоимость (сом):</span>
+                    <input type="number" name="basePrice" id="basePrice" required></label>
+
+                <div class="access-line"><span id="access-icon">…</span>
+                    <p><strong id="access-title">…</strong><small id="access-note">…</small></p></div>
+                <div class="price-box">
+                    <p><span>Скидка:</span> <strong class="discount" id="access-discount">…</strong></p>
+                    <p><span>Сумма скидки:</span> <strong id="access-discount-amount">…</strong></p>
+                    <p class="price-final-label">Итоговая стоимость:</p>
+                    <p class="price-final" id="access-final">…</p>
+                </div>
+            </section>
+
+            <section class="panel panel-category" aria-labelledby="t3-title">
+                <h2 id="t3-title"><span class="panel-icon">🗂️</span> Категория проекта</h2>
+                <label class="field field-wide"><span>Выберите категорию:</span>
+                    <select name="projectType" id="projectType">
+                        <option value="web" selected>Веб-сайт</option>
+                        <option value="mobile">Мобильное приложение</option>
+                        <option value="game">Игра</option>
+                        <option value="design">UX/UI дизайн</option>
+                        <option value="other">Другое</option>
+                    </select></label>   
+                <div class="category-card">
+                    <p class="category-title">💻 <strong id="category-title">…</strong></p>
+                    <p id="category-description">…</p>
+                    <p class="category-example">Пример: <strong id="category-example">…</strong></p>
+                </div>
+                <blockquote class="quote-card">Я создаю веб-сайты, изучаю новые технологии и стремлюсь стать профессиональным разработчиком.</blockquote>
+            </section>
+
+            <section class="panel panel-final" aria-labelledby="t4-title">
+                <h2 id="t4-title"><span class="panel-icon">⭐</span> Итоговая карточка разработчика</h2>
+                <div class="final-body">
+                    <img class="final-photo" src="C:\Users\user\Pictures\Фоновые изображения рабочего стола\12. Вода.jpg" alt="Фото разработчика">
+                    <ul class="final-list">
+                        <li><span>👤 Имя:</span><strong id="final-name">…</strong></li>
+                        <li><span>💼 Профессия:</span><strong id="final-profession">…</strong></li>
+                        <li><span>📍 Город:</span><strong id="final-city">…</strong></li>
+                        <li><span>🎂 Возраст:</span><strong id="final-age">…</strong></li>
+                        <li><span>📁 Количество проектов:</span><strong id="final-projects">…</strong></li>
+                        <li><span>⏱️ Опыт:</span><strong id="final-experience">…</strong></li>
+                        <li><span>🏅 Уровень:</span><strong id="final-level">…</strong></li>
+                        <li><span>🎯 Статус Junior:</span><strong id="final-junior">…</strong></li>
+                        <li><span>🗂️ Категория проекта:</span><strong id="final-category">…</strong></li>
+                        <li><span>📝 Описание:</span><strong id="final-description">…</strong></li>
+                        <li><span>💡 Пример проекта:</span><strong id="final-example">…</strong></li>
+                        <li><span>🔐 Доступ к проектам:</span><strong id="final-access">…</strong></li>
+                        <li><span>💰 Базовая стоимость:</span><strong id="final-base">…</strong></li>
+                        <li><span>🏷️ Скидка:</span><strong id="final-discount">…</strong></li>
+                        <li><span>🧾 Итоговая стоимость:</span><strong id="final-total">…</strong></li>
+                        <li><span>🚦 Статус проекта:</span><strong id="final-status">…</strong></li>
+                    </ul>
+                </div>
+            </section>
+
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">G</span> grow<span
+            class="brand-dot">.</span>dev</a><span>Учебный проект · Growing Landing</span><a href="#top">Наверх ↑</a>
+    </div>
+</footer>
+</body>
+</html>
