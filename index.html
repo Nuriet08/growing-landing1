@@ -6,7 +6,8 @@
     <meta name="description" content="Учебный проект Growing Landing — портфолио веб-разработчика">
     <title>Growing Landing — портфолио</title>
     <link rel="stylesheet" href="css/styles.css">
-    <script src="js/script.js" defer></script>
+    <link rel="stylesheet" href="css/blog.css">
+    <script type="module" src="./js/main.js"></script>
 </head>
 <body id="top">
 <header class="header" >
@@ -16,7 +17,7 @@
         <label class="burger" for="nav-toggle"
                aria-label="Открыть или закрыть меню"><span></span><span></span><span></span></label>
         <nav class="nav" aria-label="Основная навигация">
-            <a href="#about">Обо мне</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a>
+            <a href="#about">Обо мне</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#blog">Blog</a><a href="#contact">Контакты</a>
         </nav>
         <button class="theme-toggle" type="button" id="theme-toggle"
                 aria-label="Включить тёмную тему" aria-pressed="false" title="Переключить тему">☾
@@ -99,7 +100,9 @@
                     <h2>Что я могу <em>создать.</em></h2></div>
                 <p class="section-intro">Пока карточки статические. Позже будем управлять содержимым с помощью
                     JavaScript.</p></div>
-            <div class="cards" id="services-list"></div>
+            <p class="load-status" id="services-status" role="status" hidden></p>
+<button type="button" class="button button-outline retry-button" id="services-retry" hidden>Повторить</button>
+<div class="cards" id="services-list"></div>
         </div>
     </section>
 
@@ -142,7 +145,9 @@
                     </select></label>
             </div>
         </div>
-        <p class="projects-count" id="count" aria-live="polite"></p>
+        <p class="load-status" id="projects-status" role="status" hidden></p>
+<button type="button" class="button button-outline retry-button" id="projects-retry" hidden>Повторить</button>
+<p class="projects-count" id="count" aria-live="polite"></p>
         <div class="projects-grid" id="projects-list"></div>
         <div class="empty-state hidden" id="empty-state">
             <strong>Ничего не найдено</strong>
@@ -207,7 +212,9 @@
                 <div><p class="section-label">06 / Отзывы</p>
                     <h2>Что говорят <em>обо мне.</em></h2></div>
                 <p class="section-intro">Листайте отзывы стрелками.</p></div>
-            <div class="reviews-slider" id="reviews-slider">
+            <p class="load-status" id="reviews-status" role="status" hidden></p>
+<button type="button" class="button button-outline retry-button" id="reviews-retry" hidden>Повторить</button>
+<div class="reviews-slider" id="reviews-slider">
             <div class="review-card" id="review-card">
                 <div class="review-stars" aria-label="Пять звёзд">★★★★★</div>
                 <blockquote id="review-text">«Аккуратный адаптивный сайт и приятный интерфейс. Отличная учебная
@@ -241,6 +248,21 @@
                 </div>
                 <small>Активируем с помощью функций на лекции №12.</small></div>
         </div>
+    </section>
+
+    <section class="section container" id="blog">
+        <div class="section-heading">
+            <div><p class="section-label">Блог</p>
+                <h2>Blog <em>статьи.</em></h2></div>
+            <p class="section-intro">Публикации, авторы и комментарии из JSONPlaceholder.</p></div>
+        <div class="blog-controls">
+            <input id="blog-search" type="search" placeholder="Поиск по заголовку" aria-label="Поиск по заголовку">
+            <select id="blog-author" aria-label="Автор"><option value="all">Все авторы</option></select>
+        </div>
+        <p class="load-status" id="blog-status" role="status" hidden></p>
+        <button type="button" class="button button-outline retry-button" id="blog-retry" hidden>Повторить</button>
+        <div class="blog-grid" id="blog-list"></div>
+        <div class="show-more-wrap"><button type="button" class="button button-outline" id="blog-more" hidden>Показать ещё</button></div>
     </section>
 
     <section class="section contact-section" id="contact">

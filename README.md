@@ -69,3 +69,18 @@ git add .
 git commit -m "Complete laboratory work 14"
 git push
 ```
+
+## Лабораторная работа №15
+
+Fetch API, ES Modules и GitHub Pages.
+
+- Проекты, услуги и отзывы загружаются из `data/*.json` через `Promise.all`; состояния Loading, Error, Empty, Success и Retry.
+- Blog: публикации и авторы из JSONPlaceholder, поиск, фильтр по автору, «Показать ещё», комментарии.
+- Единая точка входа `js/main.js`. Прежний `js/script.js` сохранён для истории и не подключается.
+- Запросы GET, POST, PUT, PATCH, DELETE: `index.html?demo=http` (результат в Console).
+
+**Запуск:** только через Live Server или другой HTTP-сервер (с `file://` модули и fetch не работают).
+
+**Сайт:** _вставить ссылку GitHub Pages_
+
+**Скриншот:** _добавить после публикации_

@@ -1,0 +1,15 @@
+[hidden] { display: none !important; }
+.load-status { text-align: center; color: var(--muted); margin: 1rem 0; }
+.retry-button { display: block; margin: 0 auto 1rem; }
+.blog-controls { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.5rem; }
+.blog-controls input, .blog-controls select {
+    flex: 1 1 14rem; min-width: 0; padding: .8rem 1rem; font: inherit;
+    color: var(--ink); background: var(--white); border: 1px solid var(--border); border-radius: .75rem;
+}
+.blog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; align-items: start; }
+.blog-card { padding: 1.5rem; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow-wrap: anywhere; }
+.blog-author-name { color: var(--accent); font-weight: 700; }
+.blog-read { font: inherit; cursor: pointer; padding: .5rem 1rem; color: var(--accent); background: var(--lavender); border: 0; border-radius: .75rem; }
+.blog-comments { margin-top: 1rem; border-top: 1px solid var(--border); padding-top: .5rem; }
+@media (max-width: 64rem) { .blog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { .blog-grid { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "title": "Creative Studio",
+    "description": "Одностраничный сайт креативного агентства с крупным героем и портфолио.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "Img/projects/landing-1.svg"
+  },
+  {
+    "id": 2,
+    "title": "Digital Space",
+    "description": "Лендинг цифровой студии с анимированными блоками и формой заявки.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2025,
+    "image": "Img/projects/landing-2.svg"
+  },
+  {
+    "id": 3,
+    "title": "Travel Mood",
+    "description": "Яркая страница путешествий: маршруты, цены и галерея.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 3,
+    "year": 2023,
+    "image": "Img/projects/landing-3.svg"
+  },
+  {
+    "id": 4,
+    "title": "Fit Start",
+    "description": "Промо-страница фитнес-клуба с расписанием и тарифами.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2024,
+    "image": "Img/projects/landing-4.svg"
+  },
+  {
+    "id": 5,
+    "title": "Sneaker Hub",
+    "description": "Магазин кроссовок с каталогом, фильтрами и корзиной.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "Img/projects/shop-1.svg"
+  },
+  {
+    "id": 6,
+    "title": "Coffee Corner",
+    "description": "Онлайн-магазин кофе и аксессуаров с карточками товаров.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 4,
+    "year": 2024,
+    "image": "Img/projects/shop-2.svg"
+  },
+  {
+    "id": 7,
+    "title": "Book Nest",
+    "description": "Интернет-магазин книг с рейтингом и подборками.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 3,
+    "year": 2025,
+    "image": "Img/projects/shop-3.svg"
+  },
+  {
+    "id": 8,
+    "title": "Plant Place",
+    "description": "Магазин комнатных растений с адаптивной сеткой товаров.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 5,
+    "year": 2023,
+    "image": "Img/projects/shop-4.svg"
+  },
+  {
+    "id": 9,
+    "title": "Task Flow",
+    "description": "Планировщик задач с категориями, приоритетами и статусами.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "Img/projects/app-1.svg"
+  },
+  {
+    "id": 10,
+    "title": "Budget Pal",
+    "description": "Приложение учёта расходов с диаграммами по категориям.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "rating": 4,
+    "year": 2025,
+    "image": "Img/projects/app-2.svg"
+  },
+  {
+    "id": 11,
+    "title": "Weather Now",
+    "description": "Погодное приложение с прогнозом на неделю.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 3,
+    "year": 2024,
+    "image": "Img/projects/app-3.svg"
+  },
+  {
+    "id": 12,
+    "title": "Habit Track",
+    "description": "Трекер привычек с календарём и счётчиком серий.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2023,
+    "image": "Img/projects/app-4.svg"
+  }
+]
